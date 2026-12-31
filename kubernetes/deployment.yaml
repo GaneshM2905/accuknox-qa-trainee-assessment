@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: wisecow
-          image: wisecow:latest
+          image: ghcr.io/ganeshm2905/accuknox-qa-trainee-assessment:latest
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 4499
