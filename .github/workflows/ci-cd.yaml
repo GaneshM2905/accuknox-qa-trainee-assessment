@@ -1,0 +1,5 @@
+1 workflow run
+Add Wisecow Docker and Kubernetes configuration with CI pipeline
+failed:
+.github/workflows/ci-cd.yaml
+#1:Commit fb0af44 pushed by GaneshM2905
